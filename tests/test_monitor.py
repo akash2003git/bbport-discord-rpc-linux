@@ -31,7 +31,7 @@ class TestConfigAndOrchestrator(unittest.TestCase):
             self.assertEqual(cfg.port_version, "0.7")
             self.assertFalse(cfg.show_deaths)
 
-            script = tmp_path / "bbport_rpc.py"
+            script = tmp_path / "bbport_discord_rpc.py"
             script.write_text("#!/usr/bin/env python3\n")
             with mock.patch.dict(
                 os.environ,

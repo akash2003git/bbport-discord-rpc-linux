@@ -159,7 +159,7 @@ By default, the app uses Discord Application ID `1573767625723609229` (`Bloodbor
 
 ## Project Structure
 
-- `bbport_rpc.py` — standalone entrypoint so a cloned checkout works directly without `pip`
+- `bbport_discord_rpc.py` — standalone entrypoint so a cloned checkout works directly without `pip`
 - `install.sh` — sets up `~/.local/bin/bbport-discord-rpc` and desktop shortcuts
 - `src/bbport_rpc/config.py` — config discovery (`config.json`, env vars, `bbport` path detection)
 - `src/bbport_rpc/game_data.py` — Bloodborne `1.09` offsets, area/boss/NPC tables, and snapshots

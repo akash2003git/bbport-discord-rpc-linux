@@ -216,7 +216,7 @@ def main(argv: list[str] | None = None, entry_script: Path | None = None) -> int
         return 0
 
     if args.install_desktop:
-        candidate = entry_script or (Path(__file__).resolve().parents[2] / "bbport_rpc.py")
+        candidate = entry_script or (Path(__file__).resolve().parents[2] / "bbport_discord_rpc.py")
         target = candidate if candidate.is_file() else None
         try:
             written = install_desktop_entries(config, target)
